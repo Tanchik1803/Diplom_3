@@ -12,7 +12,8 @@ class OrderLocators:
     # Заказы
     ORDER_BUTTON =  (By.XPATH, '//button[text() = "Оформить заказ"]')
     ORDER_MODAL = (By.XPATH, './/*[@class="Modal_orderBox__1xWdi Modal_modal__contentBox__sCy8X p-10"]')
-    ORDER_NUMBER = (By.XPATH, "//h2[contains(@class, 'Modal_modal__title_shadow' )]") 
+    ORDER_NUMBER_FEED =  (By.XPATH, '(//p[@class="text text_type_digits-default"])[1]') 
+    ORDER_NUMBER_MODAL = (By.XPATH, "//h2[contains(@class, 'Modal_modal__title_shadow' )]")
     ORDER_IN_PROGRESS = (By.XPATH, ".//p[text()='Ваш заказ начали готовить']")
     CLOSE_ORDER_MODAL = (By.XPATH, '(//button[@type="button" and contains(@class, "Modal_modal__close_modified")])[1]')
     

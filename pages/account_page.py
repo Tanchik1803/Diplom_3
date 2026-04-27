@@ -30,6 +30,7 @@ class AccountPage(BasePage):
     def go_to_order_history(self):
         """Переход в историю заказов"""
         self.click_element(UL.ORDER_HISTORY_TAB)
+        self.wait_for_page_load()  # Ждём полной загрузки страницы
         return self
     
     @allure.step('Проверить заголовок страницы профиля')

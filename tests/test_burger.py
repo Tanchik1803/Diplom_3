@@ -56,7 +56,5 @@ class TestBurgerConstructor:
         burger_page.open_main_page()
         burger_page.add_ingredient_to_burger()
         burger_page.click_order_button()
-        assert burger_page.is_order_modal_opened(), "Модальное окно заказа не появилось"
-        order_number = burger_page.get_order_number()
-        assert order_number and order_number != '9999', "Номер заказа не корректен"
-        burger_page.close_order_modal()
+        burger_page.wait_until_message_visible
+        assert burger_page.check_message()

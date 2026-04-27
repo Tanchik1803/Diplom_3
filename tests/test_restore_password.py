@@ -11,7 +11,7 @@ class TestRestorePassword:
     def test_go_to_restore_password_page(self, restore_password_page):
         """Проверка перехода на страницу восстановления пароля по кнопке"""
         restore_password_page.open_main_page()
-        restore_password_page.go_to_restore_password_page()
+        restore_password_page.open_forgot_password_page()
         assert restore_password_page.is_restore_password_header_visible(), \
             "Заголовок страницы восстановления не отображается"
     
